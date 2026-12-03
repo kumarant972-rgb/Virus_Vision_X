@@ -8,9 +8,10 @@ Virus Vision X is an educational malware-analysis and image-classification proje
 
 The repository includes preprocessing, dataset splitting, training scripts, evaluation reports, and a parallel detection pipeline.
 
-## Architecture
+## Project documentation
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the system architecture diagram and component responsibilities.
+- [Complete project report](docs/PROJECT_REPORT.md) — development history, source-code details, dataset, architecture, reported results, advantages, applications, limitations, and future improvements.
+- [System architecture](docs/ARCHITECTURE.md) — architecture diagram and component responsibilities.
 
 ## Project structure
 
