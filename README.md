@@ -8,6 +8,10 @@ Virus Vision X is an educational malware-analysis and image-classification proje
 
 The repository includes preprocessing, dataset splitting, training scripts, evaluation reports, and a parallel detection pipeline.
 
+## Architecture
+
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the system architecture diagram and component responsibilities.
+
 ## Project structure
 
 - models/ — CNN and autoencoder training and inference code.
@@ -52,4 +56,4 @@ This is an educational research prototype, not a replacement for endpoint protec
 
 ## License
 
-No license has been selected. All rights remain with the respective authors until a license is added.
+This project is licensed under the [MIT License](LICENSE).
