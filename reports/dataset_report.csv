@@ -1,0 +1,4 @@
+Class,Train,Validation,Test,Total
+benign,350,75,75,500
+malware,6532,1390,1425,9347
+TOTAL,6882,1465,1500,9847

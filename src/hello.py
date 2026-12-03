@@ -1,0 +1,7 @@
+print("================================")
+print("VIRUS VISION X")
+print("AI CYBERSECURITY PROJECT")
+print("================================")
+print("Project Environment: Ready")
+print("CNN Engine: In Development")
+print("Security Mode: Safe Research")
